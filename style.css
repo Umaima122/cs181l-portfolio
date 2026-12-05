@@ -255,6 +255,7 @@ a { color: var(--blue); }
 }
 
 .site-footer p { margin: 0; }
+.site-footer a { color: #ffffff; text-decoration: underline; }
 
 /* ---------- Small screens ---------- */
 @media (max-width: 720px) {
