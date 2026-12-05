@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Umaima Tabarak Qureshi, first-semester BS Cyber Security student at Air University, Islamabad.">
+  <title>Umaima Tabarak Qureshi | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#home">Umaima Tabarak Qureshi</a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section id="home" class="hero">
+      <div class="wrap">
+        <p class="eyebrow">BS Cyber Security, First Semester</p>
+        <h1>Umaima Tabarak Qureshi</h1>
+        <p class="lead">I am a first-semester BS Cyber Security student at Air University, Islamabad. I am learning the basics of security, networking, Linux and web development, and I want to work in SOC analysis or penetration testing.</p>
+        <div class="actions">
+          <a class="button primary" href="#projects">See my projects</a>
+          <a class="button" href="#contact">Contact me</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="wrap">
+        <h2>About me</h2>
+        <p>I started my BS in Cyber Security at Air University in the National Cyber Security Academy. This is my first semester, so many topics are still new to me, and I try to learn each one properly before I move on.</p>
+        <p>I am working on the basics first: Linux commands, programming in C++, and how networks and security controls fit together. I use Cisco Networking Academy, TryHackMe and Hack The Box to practise these topics. My long-term goal is a career in SOC analysis or penetration testing.</p>
+      </div>
+    </section>
+
+    <section id="education" class="section alt">
+      <div class="wrap">
+        <h2>Education</h2>
+        <div class="stack">
+          <article class="entry">
+            <h3>BS Cyber Security</h3>
+            <p class="meta">Air University, Islamabad (National Cyber Security Academy)</p>
+            <p>Current study level: First semester.</p>
+          </article>
+          <article class="entry">
+            <h3>Intermediate (ICS, Physics)</h3>
+            <p class="meta">Punjab Group of Colleges, Islamabad</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="wrap">
+        <h2>Skills I am currently learning</h2>
+        <p class="note">I list only what I am learning now. I do not list expertise I have not practised.</p>
+        <ul class="skills">
+          <li>Linux basics</li>
+          <li>C++ programming</li>
+          <li>Discrete structures</li>
+          <li>Networking and security fundamentals</li>
+          <li>Web basics: HTML, CSS, JavaScript</li>
+          <li>WordPress</li>
+          <li>Introductory finance and cost accounting</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section alt">
+      <div class="wrap">
+        <h2>Projects</h2>
+        <p class="note">Coursework projects from my first semester.</p>
+        <div class="grid">
+          <article class="card">
+            <h3>PhishGuard AI</h3>
+            <p>Course project with a presentation playbook and a viva guide prepared for it.</p>
+          </article>
+          <article class="card">
+            <h3>SecureCampus</h3>
+            <p>ICT case study report for the SecureCampus scenario.</p>
+          </article>
+          <article class="card">
+            <h3>Operation Shadow CTF</h3>
+            <p>Report on my work in the Operation Shadow capture-the-flag challenge.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="wrap">
+        <h2>Contact</h2>
+        <p>Send me a message through this form. Your email address is only used to reply to you.</p>
+        <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="contact-form">
+          <input type="hidden" name="form-name" value="contact">
+          <p class="hp" aria-hidden="true">
+            <label>Leave this field empty <input type="text" name="bot-field" tabindex="-1" autocomplete="off"></label>
+          </p>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="button primary">Send message</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; <span id="year">2026</span> Umaima Tabarak Qureshi. Built for CS181L at Air University, Islamabad.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
